@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Agent Orchestration",
+      "owner": "Mona",
+      "status": "In Progress",
+      "recentActivity": "Planner, Designer, and Coder coordinated the dashboard build.",
+      "priority": "High",
+      "summary": "Build a repeatable pattern for coordinating specialist agents."
+    },
+    {
+      "name": "Project Atlas",
+      "owner": "Alex",
+      "status": "On Track",
+      "recentActivity": "Updated the quarterly roadmap yesterday.",
+      "priority": "Medium",
+      "summary": "Improve cross-team discovery of shared project resources."
+    },
+    {
+      "name": "Community Launch",
+      "owner": "Priya",
+      "status": "Needs Review",
+      "recentActivity": "Accessibility review requested two hours ago.",
+      "priority": "High",
+      "summary": "Prepare release messaging and contributor onboarding."
+    },
+    {
+      "name": "Developer Insights",
+      "owner": "Jordan",
+      "status": "Complete",
+      "recentActivity": "Final dashboard metrics published last week.",
+      "priority": "Low",
+      "summary": "Surface actionable engineering trends in a single view."
+    }
+  ]
+}
