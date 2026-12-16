@@ -10,3 +10,5 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-agent-orchestration-build-your-ai-dream-team/issues/1)
 
+This exercise tells the story of Mona's team building **Project Pulse**, a lightweight dashboard for understanding project ownership, status, recent activity, and priority.
+
